@@ -1,6 +1,6 @@
-# MuseCanvas FRAME
+# MuseCanvas FRAME v1.0
 
-[**下载 Windows x64 版 · 3.85 MB**](https://github.com/ZzZaadx/MuseCanvas-FRAME/releases/download/v2.8.0/MuseCanvas-FRAME-v2.8.0-win-x64.zip)　·　[使用说明](https://github.com/ZzZaadx/MuseCanvas-FRAME/blob/main/使用说明.md)　·　[反馈问题](https://github.com/ZzZaadx/MuseCanvas-FRAME/issues)　·　[参与开发](https://github.com/ZzZaadx/MuseCanvas-FRAME/blob/main/CONTRIBUTING.md)
+[**下载 Windows x64 版 · v1.0**](https://github.com/ZzZaadx/MuseCanvas-FRAME/releases/download/v1.0/MuseCanvas-FRAME-v1.0-win-x64.zip)　·　[使用说明](https://github.com/ZzZaadx/MuseCanvas-FRAME/blob/main/使用说明.md)　·　[反馈问题](https://github.com/ZzZaadx/MuseCanvas-FRAME/issues)　·　[参与开发](https://github.com/ZzZaadx/MuseCanvas-FRAME/blob/main/CONTRIBUTING.md)
 
 把参考图、镜头描述和生成结果放在一张无限画布上。想用同一张海岸照片试拍电影分镜、做海报，或改成视频提示词？把照片连到不同的提示词节点，就能并排保留每个版本。
 
@@ -47,7 +47,7 @@
 
 ## 第一次使用
 
-1. **启动**　Windows x64 需要 .NET Framework 4.8 和 Edge WebView2 Runtime。下载上方 ZIP，完整解压并运行 `MuseCanvas.exe`。升级前关闭旧版并备份 `%LOCALAPPDATA%\MuseCanvas\Studio`。
+1. **启动**　Windows x64 需要 .NET Framework 4.8 和 Edge WebView2 Runtime。下载上方 ZIP，完整解压并运行 `MuseCanvas-FRAME-v1.0.exe`。升级前关闭旧版并备份 `%LOCALAPPDATA%\MuseCanvas\Studio`。
 2. **试用画布**　打开自带的「雾岸 · 镜头练习」。双击空白处新建提示词，按 `F` 查看全部节点，`Ctrl + Z` 撤销。画布和素材保存在本机。
 3. **启用 FRAME**　在右上角设置中填写兼容 OpenAI Chat Completions 的接口地址、模型名称和密钥。点击生成会把文字和勾选的图片发送给所选服务商，图片输入需要视觉模型。服务商可能计费。
 4. **交给 Muse**　右上角打开「Muse 网页」并登录。想先检查草稿，请关闭「一键提交」。填入网页仍会上传接线附件，开启一键提交则会尝试发送。每次最多 8 份附件，合计 16 MB。
@@ -55,7 +55,7 @@
 
 ## 从源码构建
 
-在 Windows x64 上克隆仓库，运行 `build.cmd`，然后启动根目录的 `MuseCanvas.exe`。仓库附带 WebView2 SDK 1.0.2903.40 所需的 DLL。用 Node.js 20+ 执行 `node --test tests/logic.test.mjs` 检查画布逻辑。
+在 Windows x64 上克隆仓库，运行 `build.cmd`，然后启动根目录的 `MuseCanvas-FRAME-v1.0.exe`。仓库附带 WebView2 SDK 1.0.2903.40 所需的 DLL。用 Node.js 20+ 执行 `node --test tests/logic.test.mjs` 检查画布逻辑。
 
 ## 开发入口
 

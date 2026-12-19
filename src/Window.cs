@@ -43,7 +43,7 @@ partial class Studio : Form {
         smoke=test;
         data=test ? Path.Combine(Base,"test-data") : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"MuseCanvas","Studio");
         media=Path.Combine(data,"media"); Directory.CreateDirectory(media);
-        Text="Muse Canvas"; Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
+        Text="Muse Canvas FRAME v1.0"; Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath);
         MinimumSize=new Size(940,630); Width=1500; Height=940; StartPosition=FormStartPosition.CenterScreen;
         if(!test) WindowState=FormWindowState.Maximized;
         BackColor=Color.FromArgb(18,19,21); Controls.Add(board);

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://assets.musecanvas.local blob: data:; media-src 'self' https://assets.musecanvas.local blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Muse Canvas · FRAME</title><link rel="stylesheet" href="frame/panel.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="inline.css"><link rel="stylesheet" href="history.css"><link rel="icon" href="mark.png">
+</head><body>
+<header><div class="brand"><img src="mark.png" alt=""><b>Muse <span>Canvas</span></b></div><i></i>
+<button id="projects" title="我的画布"><strong id="name">未命名画布</strong><span data-icon="ChevronDown"></span></button>
+<span id="save"></span><div class="grow"></div>
+<nav id="workspaceTabs"><button data-action="workbench"><span data-icon="Clapperboard"></span>视频复刻</button><button data-action="history"><span data-icon="Layers3"></span>历史 · 资产</button></nav><div class="bar"><button id="undo" title="撤销  Ctrl Z" data-icon="Undo2"></button><button id="redo" title="重做  Ctrl Y" data-icon="Redo2"></button></div>
+<i></i><button id="help" title="操作指南" data-icon="CircleHelp"></button><button id="settings" title="提示词助手设置" data-icon="Settings2"></button>
+<button id="muse"><span data-icon="PanelRight"></span>Muse 网页</button></header>
+<main>
+<section id="frameDock" aria-label="FRAME 专长选择">
+<div class="fdHead"><span data-icon="Sparkles"></span><b>FRAME</b><span>灵感助手</span><button id="fdToggle" aria-expanded="true" title="收起 FRAME" data-icon="ChevronLeft"></button></div>
+<button id="fdOpen" title="展开 FRAME 灵感助手"><span data-icon="Sparkles"></span>FRAME<span data-icon="ChevronRight"></span></button>
+<div class="fdSearch"><input type="search" id="fdQuery" aria-label="搜索 Skill" placeholder="搜索 Skill 或用途"></div>
+<div class="fdTitle">选择 Skill <span id="fdCount"></span></div>
+<div id="fdList"></div>
+<div id="fdTarget"></div>
+</section>
+<section id="assetDock" inert aria-label="历史 · 资产"></section>
+<section id="stage" tabindex="0" aria-label="无限画布">
+<div id="world"><svg id="lines"></svg><div id="nodes"></div></div>
+<div id="empty" hidden><img src="mark.png" alt=""><h2>从一张图或一句话开始</h2><p>将图片、视频或音频拖到画布，或双击空白处写提示词</p><button data-action="import"><span data-icon="ImagePlus"></span>导入素材</button><button data-action="prompt"><span data-icon="Plus"></span>新建提示词</button></div>
+<nav class="float" id="tools">
+<button data-action="prompt" class="primary" title="新建提示词  T" data-icon="Plus"></button>
+<button data-action="select" class="active" title="选择  V" data-icon="MousePointer2"></button>
+<button data-action="pan" title="平移  H / 按住空格" data-icon="Hand"></button><i></i>
+<button data-action="import" title="导入图片、视频或音频  I" data-icon="ImagePlus"></button>
+<button data-action="workbench" title="视频复刻  R" data-icon="Clapperboard"></button>
+<button data-action="history" title="历史 · 资产" data-icon="Layers3"></button>
+</nav>
+<div id="zoom" class="float"><button data-action="out" data-icon="Minus" title="缩小"></button><button id="percent" data-action="reset" title="恢复 100%">100%</button><button data-action="in" data-icon="Plus" title="放大"></button><i></i><button data-action="fit" title="适应画布  F" data-icon="Scan"></button></div>
+<div id="hint"></div><div id="message" role="status" hidden></div>
+</section>
+<aside hidden>
+<div id="divider"></div><div class="webbar"><button data-action="back" data-icon="ChevronLeft" title="返回"></button><button data-action="home" data-icon="House" title="Muse 首页"></button><button data-action="reload" data-icon="RefreshCw" title="刷新"></button><span id="status">正在连接</span><div class="grow"></div><button data-action="account" id="account"></button><button data-action="close" data-icon="PanelRightClose" title="收起网页"></button></div>
+<div id="view"><div class="connection"><img src="mark.png" alt=""><h3 id="net-title">正在打开 Muse 网页</h3><p id="net-line" role="status">正在启动 WebView2</p><small id="net-route"></small><p id="net-help">首次连接需要经过多个登录页面，请稍候。</p><button data-action="home" id="retry" hidden><span data-icon="RefreshCw"></span>重新连接</button></div></div>
+<div class="webbar foot"><label title="关闭后只填入草稿，不自动点击发送"><input type="checkbox" id="autoSubmit"> 一键提交</label><div class="grow"></div><button data-action="capture"><span data-icon="ArrowDownToLine"></span>收取当前结果</button></div>
+</aside>
+</main>
+<dialog><div class="dialoghead"><h2></h2><div class="grow"></div><button id="dismiss" title="关闭" data-icon="X"></button></div><div id="content"></div></dialog>
+<script type="module" src="studio.js"></script></body></html>

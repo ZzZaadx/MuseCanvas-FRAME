@@ -1,0 +1,39 @@
+.nodefoot button.frameLaunch{color:var(--lime);background:#303728;font-size:12px;letter-spacing:.06em}
+#framePanel .fGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+#framePanel .fOptions{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px}
+#framePanel .fOptions select{padding:10px 5px}
+#framePanel textarea{min-height:60px}
+#framePanel summary{cursor:pointer;color:var(--lime);margin:8px 0 12px}
+#framePanel .fPreview,#framePanel .fPreview label{display:flex;flex-direction:column;min-width:0}
+#framePanel .fPreview label,#framePanel #fText{flex:1}
+#framePanel #fText{min-height:240px;font-size:14px;line-height:1.8}
+#framePanel #fStatus{min-height:24px;color:#eed5a5;font-size:13px;overflow-wrap:anywhere}
+#framePanel .fImages{display:flex;gap:8px;flex-wrap:wrap}
+#framePanel .fImages label{position:relative;text-align:center;cursor:pointer;font-size:11px}
+#framePanel .fImages input{position:absolute;left:4px;top:4px;width:16px;margin:0;accent-color:var(--lime)}
+#framePanel .fImages img{display:block;width:68px;height:56px;object-fit:cover;border-radius:8px}
+#framePanel input:checked+img,#framePanel :focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+#framePanel .row{position:sticky;bottom:0;background:#1d1e22;padding:12px 0}
+@media(max-width:720px){#framePanel .fGrid{grid-template-columns:1fr;gap:16px}}
+#frameDock{flex:none;width:clamp(220px,18vw,284px);background:#191b1e;border-right:1px solid #34373c;display:flex;flex-direction:column;min-height:0;position:relative;z-index:7}
+#frameDock .fdHead{display:flex;align-items:center;gap:7px;padding:16px 12px 12px 18px;color:var(--lime)}
+.fdHead b{letter-spacing:1px;font-size:16px}
+.fdHead span:last-of-type{color:#c0c5cb;font-size:12px}
+#fdToggle{margin-left:auto}
+.fdSearch{padding:0 14px}
+#fdQuery{width:100%;background:#101214;border-radius:9px;padding:10px 12px;font-size:13px;user-select:text}
+.fdTitle{display:flex;justify-content:space-between;padding:18px 18px 10px;font-weight:600}
+#fdCount{color:var(--lime);font-size:12px;font-variant-numeric:tabular-nums}
+#fdList{overflow:auto;padding:0 10px 14px;flex:1;overscroll-behavior:contain}
+#fdList h3,#fdList p{font-size:12px;color:#a2a9b1;padding:12px 8px 4px;font-weight:400}
+#fdList button{display:flex;justify-content:space-between;width:100%;height:36px;color:#e4e6e8;font-size:13px}
+#fdList button svg{width:15px;color:#787f88}
+#fdList button:is(:hover,[aria-pressed=true]){background:#313b28;color:var(--lime)}
+#fdList button:is(:hover,[aria-pressed=true]) svg{color:inherit}
+#fdTarget{padding:14px 16px;border-top:1px solid var(--line);color:#c4cbba;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#fdOpen{display:none}
+#frameDock.folded{width:46px}
+#frameDock.folded>:not(#fdOpen){display:none}
+#frameDock.folded #fdOpen{display:flex;writing-mode:vertical-rl;letter-spacing:2px;color:var(--lime);height:auto;padding:16px 0;align-self:center}
+main:has(#assetDock.shown) #frameDock{display:none}
+main:has(#frameDock:not(.folded)):not(:has(#assetDock.shown)) aside{max-width:calc(100vw - 540px)}

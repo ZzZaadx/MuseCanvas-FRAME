@@ -1,0 +1,64 @@
+.blankbox{display:flex;flex-direction:column;gap:10px;padding:13px;height:100%}
+.dropzone,.expect{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#a6abb2;background:#181a1e;border-radius:12px;border:1px dashed #494c53;font-size:13px}
+.dropzone i{border-radius:50%;width:40px;height:40px;background:#303337;color:var(--lime);display:grid;place-items:center}
+.dropzone:hover,.blankbox.hover .dropzone{border-color:var(--lime);background:#252923}
+.specs,.boxactions{display:flex;align-items:center;gap:8px}
+.specs{color:#aaafb7;font-size:12px}.specs span:first-child{margin-right:auto}.specs select,.specs span+span,.specs select+span{border-radius:7px;background:#303237;color:#e6e7eb;padding:6px 9px;cursor:pointer}
+.boxactions button{font-size:13px;background:#303237;height:32px;flex:1}.boxactions button:first-child{color:var(--lime)}
+.actual{position:absolute;top:9px;left:10px;background:#111317bb;border-radius:6px;padding:4px 7px;color:#eee;font-size:11px;pointer-events:none}
+.actual:empty{display:none}.media:hover .actual,.node.selected .actual{top:47px}.audio .media .actual{top:12px}
+dialog:has(.lab){width:min(1140px,96vw);max-height:94vh}
+.lab{font-size:13px}.labgrid{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);gap:20px}
+.labgrid>*{min-width:0}.lab h3{margin:4px 0 14px}.lab video{display:block;object-fit:contain;height:100%;width:100%;border-radius:12px}
+#inbox,.monitor,.progress video{background:#0e0f11;border-radius:12px;display:grid;place-items:center;overflow:hidden;height:clamp(180px,33vh,352px)}
+#inbox{border:1px dashed #585d64}#inbox video{max-height:clamp(180px,33vh,352px)}
+#content #bigplus{width:100%;height:100%;background:#16171b;flex-direction:column;gap:15px}
+#bigplus svg{width:40px;height:40px;color:var(--lime)}
+.sources{max-height:220px;overflow:auto;display:grid;gap:8px}
+#content .sources button{height:65px;justify-content:flex-start;padding:7px 11px;min-width:0;width:100%}.sources video{width:80px;height:48px;border-radius:6px;background:#111}
+.sources span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}.lab .chosen{outline:1px solid var(--lime);outline-offset:-2px}
+.pipeline,.facts,.transport,.legend,.pair,#events,#samples{display:flex;align-items:center;gap:10px}
+.pipeline,.facts{margin:8px 0 14px;padding:10px 13px;flex-wrap:wrap;border-radius:10px;background:#15161a;color:#b9bdc5}
+.pipeline{justify-content:space-between;margin-top:22px}.facts b,.pipeline span:first-child,.legend span:first-child,#tc,.expect{color:var(--lime)}
+.facts button,.legend span:last-child{margin-left:auto}
+.progress{text-align:center}.progress h3{margin:14px}.progress progress{accent-color:var(--lime);width:60%}
+#screen{position:relative;cursor:crosshair}#grid.on{position:absolute;inset:0;background-image:linear-gradient(#fff5 1px,transparent 1px),linear-gradient(90deg,#fff5 1px,transparent 1px);background-size:10% 10%}#grid i{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--lime);transform:translate(-50%,-50%);box-shadow:0 0 0 2px #0006}
+.transport{gap:5px;margin:9px 0;flex-wrap:wrap}#tc{margin:auto;font-variant-numeric:tabular-nums}
+.track{position:relative;height:52px;background:#131519;border-radius:6px;overflow:hidden}
+#plot,.track input{width:100%;height:100%;position:absolute;inset:0}
+.track i{position:absolute;top:0;bottom:0;width:2px;background:white}
+#content #scrub{padding:0;margin:0;opacity:0;cursor:ew-resize}
+.legend,#coord,#timing,#draftstatus,#events{font-size:12px;color:#a7abb3;margin:7px 0;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.legend em{font-style:normal;color:#ffa275}.legend strong{color:#88c7ff}
+.filmstrip,#samples{display:flex;gap:5px;overflow:auto;margin:10px 0;scrollbar-width:thin;padding:2px 0 5px}
+.filmstrip button{flex:none;display:grid;place-items:center;padding:0;position:relative;width:88px;height:58px;overflow:hidden}
+.filmstrip img,#samples img{display:block;width:100%;height:100%;object-fit:contain;background:#101115}
+.filmstrip span{position:absolute;left:3px;bottom:3px;padding:2px 4px;font-size:10px;color:#fff;background:#000a;border-radius:4px}
+#samples div{min-width:64px}#samples img{height:56px}
+.lab details{border-top:1px solid #36383e;margin:12px 0;padding-top:10px}
+.lab summary{cursor:pointer;color:#c5c8ce;padding:4px 0}
+#content .lab select,#content .lab input{margin:0;min-width:0;padding:8px}
+#content #script{height:clamp(210px,34vh,370px);font-size:14px;color:#e3e5e8;line-height:1.7;margin-top:0}
+#fields{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-top:8px}
+#content #fields label{margin:0;min-width:0}#content #fields input{margin:3px 0}
+#content #events button{height:24px;padding:0 7px;font-size:12px;color:#d0e9a0}
+.script .row{justify-content:flex-end}#create{flex:1}
+@media(max-width:760px){.labgrid{grid-template-columns:1fr}.monitor{height:250px}.pipeline{display:none}}
+
+.reverseRoute{margin:12px 0;padding:10px 12px;border:1px solid #414738;background:#232720;border-radius:10px}
+#content .reverseRoute label{display:flex;align-items:center;gap:12px;margin:0;white-space:nowrap}
+#content .reverseRoute select{flex:1;min-width:0;width:auto;margin:0;padding:6px}
+.reverseRoute small{display:block;margin-top:5px;color:#bec9af}
+#reverseTask{position:absolute;top:12px;right:10px;width:min(375px,95%);padding:14px;background:#232529;border:1px solid #505744;border-radius:13px;z-index:8;box-shadow:0 8px 25px #0005;overflow-wrap:anywhere}
+#reverseTask p{margin:8px 0;color:#c3c7ce;font-size:13px}
+.castPanel{padding:10px 12px;margin-bottom:10px;background:#23282a;border:1px solid #393f43;border-radius:12px}
+#content .castPanel select{width:auto;min-width:0;margin:0;padding:6px 8px;font-size:12px}
+#content .castPanel .row{margin:8px 0;gap:7px}
+#content #castPick{flex:1;width:0}
+#castThumb{width:46px;height:50px;border-radius:7px;object-fit:cover}
+.castRules{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+#content .castRules label{display:flex;align-items:center;gap:6px;margin:0;font-size:12px}
+#content .castRules input,#autoSubmit{width:auto;accent-color:var(--lime);margin:0}
+#content #castStart{width:100%;margin-top:8px}#content #castNotes{padding:7px;font-size:12px}
+.castPanel small{color:#a7b2b7;display:block;margin-top:6px;font-size:11px}
+.webbar.foot label{display:flex;gap:5px;align-items:center;cursor:pointer;color:var(--lime)}

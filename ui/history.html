@@ -1,0 +1,11 @@
+<div class="dockBody">
+  <div class="dockTitle"><h2>历史 · 资产</h2><span id="assetCount"></span><div class="grow"></div><button id="showTrash" title="最近删除" aria-label="最近删除" aria-pressed="false"></button><button id="hideShelf" title="收起历史资产  Esc" aria-label="收起历史资产"></button></div>
+  <div class="dockFilter">
+    <input type="search" id="assetQuery" placeholder="搜索素材或画布" aria-label="搜索素材或画布">
+    <select id="assetSource" aria-label="筛选素材来源"><option value="">全部来源</option><option>本地上传</option><option>Muse 生成</option><option>画布提取</option></select>
+  </div>
+  <div class="dockTabs" role="group" aria-label="素材类型"><button data-type="">全部</button><button data-type="image">图片</button><button data-type="video">视频</button><button data-type="audio">音频</button></div>
+  <div id="shelf"></div>
+  <div class="dockFoot">拖到画布使用 · 点击缩略图预览</div>
+</div>
+<div id="assetDivider" tabindex="0" role="separator" aria-orientation="vertical" aria-label="调整历史资产宽度" title="左右拖动调整宽度 · 双击恢复默认"></div>

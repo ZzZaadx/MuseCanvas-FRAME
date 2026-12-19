@@ -1,5 +1,9 @@
 # MuseCanvas FRAME v1.0
 
+**简体中文** · [English](README.en.md)
+
+右上角点击 **EN / 中文** 即时切换界面，选择会保存在本机。旁边的 **GitHub** 按钮会用默认浏览器打开项目。界面语言与提示词输出语言可分开选择。已有草稿、素材编号、部分高级视频模板与外部网页保留原语言。
+
 [**下载 Windows x64 版 · v1.0**](https://github.com/ZzZaadx/MuseCanvas-FRAME/releases/download/v1.0/MuseCanvas-FRAME-v1.0-win-x64.zip)　·　[使用说明](https://github.com/ZzZaadx/MuseCanvas-FRAME/blob/main/使用说明.md)　·　[反馈问题](https://github.com/ZzZaadx/MuseCanvas-FRAME/issues)　·　[参与开发](https://github.com/ZzZaadx/MuseCanvas-FRAME/blob/main/CONTRIBUTING.md)
 
 把参考图、镜头描述和生成结果放在一张无限画布上。想用同一张海岸照片试拍电影分镜、做海报，或改成视频提示词？把照片连到不同的提示词节点，就能并排保留每个版本。

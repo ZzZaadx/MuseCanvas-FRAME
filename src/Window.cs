@@ -177,7 +177,10 @@ partial class Studio : Form {
             case "settings":result=Settings();break;
             case "configure":Configure(m);break;
             case "frameWrite":result=await WritePrompt(S(m,"text"),systemPrompt:S(m,"system"),pictures:json.ConvertToType<string[]>(m["pictures"]));break;
-            case "write":result=await WritePrompt(S(m,"text"));break;
+            case "github":
+                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo("https://github.com/ZzZaadx/MuseCanvas-FRAME"){UseShellExecute=true});
+                break;
+            case "write":result=await WritePrompt(S(m,"text"),systemPrompt:S(m,"language")=="en"?"Polish the draft into one English image or video prompt. Preserve references, timing, camera moves, audio and exact quoted copy. Return the prompt only.":null);break;
             case "save":SaveState(S(m,"value"));break;
             case "load":result=LoadState();break;
             default:throw new Exception("未知操作");

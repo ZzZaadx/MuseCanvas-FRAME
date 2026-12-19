@@ -1,0 +1,13 @@
+#uiLang{font-size:13px;font-weight:600;background:#354329;color:var(--lime);min-width:46px}
+#uiLang:hover{background:#485837}
+#github{font-size:13px;gap:6px;color:#e1e4ed;background:#282a30}
+#github:hover{background:#393c44}
+:lang(en) #fdList button{white-space:normal;text-align:left;height:auto;min-height:36px;padding:6px 9px;line-height:1.35}
+html[lang=en] #fdTarget{font-size:11px}
+html[lang=en] #framePanel .fOptions{grid-template-columns:1.6fr 1fr 1fr}
+html[lang=en] #framePanel select{min-width:0}
+html[lang=en] #content button{white-space:normal;line-height:1.2}
+@media(max-width:1340px){#save{display:none}#projects strong{max-width:12vw}header .brand span{display:none}#github{font-size:0;gap:0}}
+@media(max-width:1060px){header .brand b,header>i,header .bar,#workspaceTabs svg{display:none}#workspaceTabs button{font-size:12px}header{padding:0 6px}#muse{margin-left:2px;padding:0 6px}}
+@media(max-width:750px){#workspaceTabs button{font-size:0;gap:0}#workspaceTabs svg{display:block}#projects strong{max-width:68px}#muse{font-size:0;gap:0}}
+@media(max-width:550px){header .brand{display:none}#projects strong{max-width:36px}header button{padding:0 4px;min-width:28px}}

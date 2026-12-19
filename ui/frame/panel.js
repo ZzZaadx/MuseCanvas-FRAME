@@ -46,6 +46,7 @@ export async function openFrame({n,category,linked,modal,close,esc,settings,appl
     if(ratio.disabled)ratio.value='16:9';
   }
   skill.value=category;
+  if(document.documentElement.lang==='en')lang.value='en';
   refresh();
   skill.onchange=refresh;
   if(prev.options){

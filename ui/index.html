@@ -3,12 +3,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://assets.musecanvas.local blob: data:; media-src 'self' https://assets.musecanvas.local blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Muse Canvas · FRAME v1.0</title><link rel="stylesheet" href="frame/panel.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="lab.css"><link rel="stylesheet" href="inline.css"><link rel="stylesheet" href="history.css"><link rel="icon" href="mark.png">
-</head><body>
+<link rel="stylesheet" href="locale.css"></head><body>
 <header><div class="brand"><img src="mark.png" alt=""><b>Muse <span>Canvas</span></b></div><i></i>
 <button id="projects" title="我的画布"><strong id="name">未命名画布</strong><span data-icon="ChevronDown"></span></button>
 <span id="save"></span><div class="grow"></div>
 <nav id="workspaceTabs"><button data-action="workbench"><span data-icon="Clapperboard"></span>视频复刻</button><button data-action="history"><span data-icon="Layers3"></span>历史 · 资产</button></nav><div class="bar"><button id="undo" title="撤销  Ctrl Z" data-icon="Undo2"></button><button id="redo" title="重做  Ctrl Y" data-icon="Redo2"></button></div>
-<i></i><button id="help" title="操作指南" data-icon="CircleHelp"></button><button id="settings" title="提示词助手设置" data-icon="Settings2"></button>
+<i></i><button id="uiLang" title="Switch to English">EN</button>
+<button id="github" title="GitHub · MuseCanvas-FRAME" aria-label="GitHub · MuseCanvas-FRAME"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 22v-4c-3 1-4-1-5-2m11 6v-4a3 3 0 0 0-1-2.4c4-.5 7-2 7-7a5 5 0 0 0-1.5-3.5A5 5 0 0 0 19 1.8c-1.6-.1-3.4 1-4 1.4a13 13 0 0 0-6 0c-.6-.4-2.4-1.5-4-1.4a5 5 0 0 0-.5 3.3A5 5 0 0 0 3 8.6c0 5 3 6.5 7 7A3 3 0 0 0 9 18"/></svg>GitHub</button>
+<button id="help" title="操作指南" data-icon="CircleHelp"></button><button id="settings" title="提示词助手设置" data-icon="Settings2"></button>
 <button id="muse"><span data-icon="PanelRight"></span>Muse 网页</button></header>
 <main>
 <section id="frameDock" aria-label="FRAME 专长选择">

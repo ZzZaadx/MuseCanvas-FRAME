@@ -40,7 +40,7 @@ export function installPanels(ctx){
     if(!draft.trim())return notice('先写一句创作意图');
     if(!(await call('settings')).model)return settings();
     modal('润色提示词','<p>正在整理这个镜头的文字…</p>');
-    const el=$('#content p'),text=await call('write',{text:draft});
+    const el=$('#content p'),text=await call('write',{text:draft,language:document.documentElement.lang});
     if(!el.isConnected||!$('dialog').open)return;
     modal('润色预览','<p>确认后才会替换原文，替换后可撤销。</p><textarea id="revised"></textarea>'+row(ok('采用提示词')+'<button id="cancel">保留原文</button>'));
     $('#revised').value=text;$('#cancel').onclick=close;

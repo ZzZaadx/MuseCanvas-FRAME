@@ -1,3 +1,4 @@
+import {installLanguage,searchTerms} from './locale.js';
 import {openFrame} from './frame/panel.js';
 import {skillCatalog} from './frame/public/skill-catalog.js';
 import {aliases,composeRequest,installMentions} from './references.js';
@@ -621,7 +622,7 @@ $('#fdOpen').onclick=()=>expandFrame(true);
 new ResizeObserver(()=>{if(loaded)transform()}).observe(dock);
 function listSkills(){
   const term=query.value.trim().toLowerCase();
-  const matches=skillCatalog.filter(s=>[s.name,s.id,s.group,s.summary,s.focus].join(' ').toLowerCase().includes(term));
+  const matches=skillCatalog.filter(s=>searchTerms(s).includes(term));
   $('#fdCount').textContent=matches.length+' / '+skillCatalog.length;
   $('#fdList').innerHTML=[...new Set(matches.map(s=>s.group))].map(group=>
     '<h3>'+esc(group)+'</h3>'+matches.filter(s=>s.group===group).map(s=>
@@ -736,6 +737,8 @@ async function start(){
   loaded=true;switchProject(db.projects.find(a=>a.id===db.current)||db.projects[0]);
   window.flushProject=()=>save(true);window.studioReady=true;
 }
+installLanguage();
+$('#github').onclick=()=>desktop?call('github'):window.open('https://github.com/ZzZaadx/MuseCanvas-FRAME','_blank','noopener,noreferrer');
 start().catch(e=>{window.startError=e.message;notice(e.message,60000)});
 
 

@@ -1,0 +1,12 @@
+*.exe
+*.zip
+*.pdb
+.env*
+node_modules/
+test-data/
+Profiles/
+media/
+writer.json*
+projects.json*
+*.log
+.vs/
